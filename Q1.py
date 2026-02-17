@@ -131,4 +131,82 @@
 # print(maxNum)
 # Find the second smallest and second largest
 
+# Bank
+
+# fetch Bal, add Amount
+
+
+# class Bank:
+#     # amount = 10000
+#     def __init__(self, addAmount):
+#         self.addAmount = addAmount
+
+#     def getBal(self):
+#         amount = amount + self.addAmount
+#         return amount
+# ICICI = Bank(2000)
+# print(ICICI.getBal())
+
+
+# class Bank:
+#     # creating constructor
+#     def __init__(self, bal):
+#         self.bal = bal
+#     # deposite
+#     def deposite(self, amount):
+#         self.bal = self.bal + amount
+#         return self.bal
+    
+#     # for withdraw
+#     def withdraw(self, amountW):
+#         self.bal = self.bal - amountW
+#         return self.bal
+
+# ICICI = Bank(10000)
+# print(ICICI.deposite(2000))
+# print(ICICI.withdraw(4000))
+
+
+
+
+
+# # find the second highest and second lowest 
+# def findNumber(lists):
+#     maxNum = 0;
+#     secondMax = 0;
+    
+#     for i in range(len(lists)):
+#         if lists[i] > maxNum: 
+#             maxNum = lists[i]
+
+#     for i in range(len(lists)):
+#         if lists[i] > secondMax and lists[i] != maxNum:
+#             secondMax = lists[i];
+#     return secondMax
+
+# print(findNumber(lists))
+
+# student = { "name": "Abc", "rollNo": 12212, "year": 2023 }
+
+# for data, index in enumerate(student):
+#     print(data, index, student[index])
+
+# lists = [12, 95, 78, 34, 32, 56, 23]
+
+# for data, index in enumerate(lists):
+#     print(data, index)
+
+# find the sum of list elements
+lists = [12, 95, 78, 34, 32, 56, 23]
+
+# s -1 
+sum = 0;
+for i in lists:
+    sum = sum + i
+
+print(sum)
+
+# s - 2
+for i in range(len(lists)):
+    sum = sum + lists[i]
 
